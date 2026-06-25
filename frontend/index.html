@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Brain API</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🧠 Second Brain</h1>
+        <p>
+            AI Powered REST API built using FastAPI
+        </p>
+    </header>
+
+    <!-- ============================= -->
+    <!-- Summarize -->
+    <!-- ============================= -->
+
+    <section class="card">
+
+        <h2>📄 Summarize Text</h2>
+
+        <textarea
+            id="summaryText"
+            placeholder="Enter text to summarize..."
+        ></textarea>
+
+        <button onclick="summarizeText()">
+            Generate Summary
+        </button>
+
+        <div class="output">
+
+            <h3>Summary</h3>
+
+            <pre id="summaryResult"></pre>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- Translate -->
+    <!-- ============================= -->
+
+    <section class="card">
+
+        <h2>🌍 Translate Text</h2>
+
+        <textarea
+            id="translateText"
+            placeholder="Enter text to translate..."
+        ></textarea>
+
+        <select id="language">
+
+            <option>English</option>
+            <option>Hindi</option>
+            <option>French</option>
+            <option>German</option>
+            <option>Spanish</option>
+
+        </select>
+
+        <button onclick="translateText()">
+            Translate
+        </button>
+
+        <div class="output">
+
+            <h3>Translation</h3>
+
+            <pre id="translateResult"></pre>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- Email -->
+    <!-- ============================= -->
+
+    <section class="card">
+
+        <h2>✉ Generate Email</h2>
+
+        <input
+            id="purpose"
+            type="text"
+            placeholder="Purpose of Email"
+        >
+
+        <select id="tone">
+
+            <option>Professional</option>
+            <option>Formal</option>
+            <option>Friendly</option>
+            <option>Casual</option>
+
+        </select>
+
+        <button onclick="generateEmail()">
+            Generate Email
+        </button>
+
+        <div class="output">
+
+            <h3>Email</h3>
+
+            <pre id="emailResult"></pre>
+
+        </div>
+
+    </section>
+
+
+    <!-- ============================= -->
+    <!-- History -->
+    <!-- ============================= -->
+
+    <section class="card">
+
+        <div class="history-header">
+
+            <h2>📜 Request History</h2>
+
+            <button onclick="loadHistory()">
+                Refresh
+            </button>
+
+        </div>
+
+        <pre id="historyResult"></pre>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
